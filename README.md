@@ -200,11 +200,27 @@ Cybersecurity has been part of my journey for the past 8 years. This repository 
 
 <a href="http://www.github.com/mochbayuw"><img src="https://github-readme-streak-stats.herokuapp.com/?user=mochbayuw&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
 
+
 ### Support Me
 
-<ul style="list-style-type: none; margin: 0;">
+<p align="left">
+  <!-- Buy Me a Coffee -->
+  <a href="https://www.buymeacoffee.com/testanotherwhitecat" target="_blank" rel="noreferrer">
+    <img
+      src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
+      alt="Buy Me a Coffee"
+      title="Buy Me a Coffee"
+      width="150"
+    />
+  </a>
 
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.buymeacoffee.com/testanotherwhitecat"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a></li>
-
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.ko-fi.com/anothercat"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" width="150"/></a></li>
-</ul>
+  <!-- Ko-fi -->
+  <a href="https://ko-fi.com/anothercat" target="_blank" rel="noreferrer">
+    <img
+      src="https://storage.ko-fi.com/cdn/kofi2.png?v=3"
+      alt="Ko-fi"
+      title="Ko-fi"
+      width="150"
+    />
+  </a>
+</p>
